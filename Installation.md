@@ -13,7 +13,7 @@ On linux, install fuse
 ##NodeJS:
 
 1. npm install -g coffee-script
-2. git clone https://github.com/thejinx0r/node-gdrive-fuse
+2. git clone https://github.com/thejinx0r/node-gdrive-fuse.git
 3. cd node-gdrive-fuse
 4. npm install
 5. cd src
