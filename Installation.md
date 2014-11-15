@@ -21,6 +21,7 @@ On linux, install fuse
 7. coffee fs.coffee
 9. optional: coffee watch.coffee
 
+##Unmounting
 To unmount:
 
 On OSX, `diskutil unmount YOUR_PATH`
