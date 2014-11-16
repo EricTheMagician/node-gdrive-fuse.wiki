@@ -13,4 +13,4 @@ The parameters that need to be changed are
 6. **maxCache**: The watcher (coffee watch.coffee) will keep an eye on the size of your cache folder. If it gets bigger than maxCache (in MB), it will delete old files to make space for newer files.
 7. **uploadChunkSize**: When uploading files, upload files in chunks of "uploadChunkSize". The default is 16MB. According to Google's Documentation, this should be a multiple of 256KB.  Anything larger than 16MB may cause Node to become unstable.
 Access tokens expire after 30 days. To make it easier to get one, it should show you a link to sign in, and the rest should be handled automatically. These parameters are not used right now, but will be soon.
-8.The other parameters, such as clientId, clientSecret and redirectUrl should be left the way they are, or edit them if you know what you are doing.
+8. The other parameters, such as clientId, clientSecret and redirectUrl should be left the way they are, or edit them if you know what you are doing.
