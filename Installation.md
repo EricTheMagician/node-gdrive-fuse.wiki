@@ -17,7 +17,7 @@ On Ubuntu Server, you need to make sure the following packages are installed:
 `sudo apt-get install fuse`  
 `sudo apt-get install pkg-config`  
 `sudo apt-get install libfuse-dev`  
-'sudo apt-get install git'
+`sudo apt-get install git`
   
 For other 'flavors' of Linux, you may need to install additional packages.  
   
