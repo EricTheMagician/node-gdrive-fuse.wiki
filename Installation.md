@@ -3,7 +3,7 @@
 ###Requirements
 This code has been designed and is tested to work on the following Operating Systems:  
 * Apple OS X 10.x  
-* Ubuntu Server 14.10  
+* Ubuntu Server 14.04.1 LTS  
 
 **This code is not compatible with Windows.**
 
