@@ -1,15 +1,28 @@
 #Installation Instructions
 
 ###Requirements
-Linux / MacOSX with FUSE.
+This code has been designed and is tested to work on the following Operating Systems:  
+* Apple OS X 10.x  
+* Ubuntu Server 14.10  
 
-**Fuse is not compatible with Windows.**
+**This code is not compatible with Windows.**
 
-##Install Fuse
-On mac, install osxfuse.
+##Prerequisite Software
+On Apple OS X, you need to install osxfuse.
 
-On linux, install fuse
+On Ubuntu Server, you need to make sure the following packages are installed:
 
+`sudo apt-get install nodejs`  
+`sudo apt-get install npm`  
+`sudo apt-get install fuse`  
+`sudo apt-get install pkg-config`  
+`sudo apt-get install libfuse-dev`  
+  
+For other 'flavors' of Linux, you may need to install additional packages.  
+  
+If you have a working set of instructions for other environments, please contact the author.
+  
+  
 ##NodeJS:
 
 1. npm install -g coffee-script
