@@ -18,8 +18,12 @@ On Ubuntu Server, you need to make sure the following packages are installed:
 `sudo apt-get install pkg-config`  
 `sudo apt-get install libfuse-dev`  
 `sudo apt-get install git`
+
+Also, due to a package conflict within Ubuntu, node.js is referred to as 'nodejs' instead of 'node' on this platform.  You will need to create the following symbolic link (assuming you are not using the Ubuntu 'node' package on your system)
+
+`ln -s /usr/bin/nodejs /usr/bin/node`
   
-For other 'flavors' of Linux, you may need to install additional packages.  
+For other 'flavors' of Linux, you may need to install additional packages or make other configuration changes.  If you find yourself in this situation and have solved any issues, please share your findings.  
   
 If you have a working set of instructions for other environments, please contact the author.
   
