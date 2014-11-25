@@ -12,14 +12,19 @@ On Apple OS X, you need to install osxfuse.
 
 On Ubuntu Server, you need to make sure the following packages are installed:
 
-`sudo apt-get install nodejs`  
-`sudo apt-get install npm`  
-`sudo apt-get install fuse`  
-`sudo apt-get install pkg-config`  
-`sudo apt-get install libfuse-dev`  
-`sudo apt-get install git`
+* git
+* nodejs
+* npm
+* pkg-config
+* fuse
+* libfuse-dev
 
-Also, due to a package conflict within Ubuntu, node.js is referred to as 'nodejs' instead of 'node' on this platform.  You will need to create the following symbolic link (assuming you are not using the Ubuntu 'node' package on your system)
+You can use this command to install them all at once on a fresh system:
+
+ 
+`sudo apt-get install git nodejs npm pkg-config fuse libfuse-dev`
+
+Also, due to a package conflict within Ubuntu, node.js is referred to as 'nodejs' instead of 'node' on this platform.  You may need to create the following symbolic link (assuming you are not using the Ubuntu 'node' package on your system)
 
 `ln -s /usr/bin/nodejs /usr/bin/node`
   
