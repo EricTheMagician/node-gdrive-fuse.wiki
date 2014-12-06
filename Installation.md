@@ -41,14 +41,13 @@ If you have a working set of instructions for other environments, please contact
 3. `cd node-gdrive-fuse`
 4. `npm install`
 5. cd src
-6. copy the config.json.sample to config.json and edit it. [more information](Configuration)
-7. `coffee client.coffee` (1st time only)
+6. (optional) copy the config.json.sample to config.json and edit it as required. [more information](Configuration)
+7. `coffee client.coffee` (1st time only) 
   1. On first load, you will be presented with a [link to a google authentication page](https://accounts.google.com/o/oauth2/auth?access_type=offline&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&approval_prompt=force&response_type=code&client_id=520595891712-ofd914r711g7cuq8uofet8ekf7mneo2g.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Fdevbox.example.com%2F)
   2. Visit this link and follow the steps to authenticate your account to allow GDriveFS to access your files.
-  3. Eventually, you will be redirected to a missing page that looks something like "http://devbox.example.com/?code=accesscode123456"
-  4. Copy everything that is after "code", e.g. "accesscode123456" and paste it in the terminal. Press enter and it should say "Access Token Set".
+  3. Copy the access code as indicated by the pop up window and paste it in the terminal. Press enter and it should say "Access Token Set".
 7. `coffee fs.coffee`
-8. optional: `coffee watch.coffee`
+8. optional: `coffee watch.coffee`. The Watcher monitors the cache folder so that it doesn't get too large.
 
 ##Unmounting
 To unmount:
