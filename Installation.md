@@ -8,7 +8,7 @@ This code has been designed and is tested to work on the following Operating Sys
 **This code is not compatible with Windows.**
 
 ##Prerequisite Software
-On Apple OS X, you need to install osxfuse.
+On Apple OS X, you need to install osxfuse and concurrencykit.
 
 On Ubuntu Server, you need to make sure the following packages are installed:
 
@@ -19,11 +19,14 @@ On Ubuntu Server, you need to make sure the following packages are installed:
 * build-essential
 * fuse
 * libfuse-dev
+* libck-dev
 
 You can use this command to install them all at once on a fresh system:
 
  
-`sudo apt-get install git nodejs npm pkg-config build-essential fuse libfuse-dev`
+`sudo apt-get install git nodejs npm pkg-config build-essential fuse libfuse-dev; sudo apt-get install libck-dev`
+
+If you are having problems installing libck-dev, please see [this page](node-gdrive-fuse/wiki/Installing-libck-on-ubuntu-and--debian)
 
 Also, due to a package conflict within Ubuntu, node.js is referred to as 'nodejs' instead of 'node' on this platform.  You may need to create the following symbolic link (assuming you are not using the Ubuntu 'node' package on your system)
 
