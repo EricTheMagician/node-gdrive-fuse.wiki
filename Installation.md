@@ -28,7 +28,7 @@ You can use these commands to install them all on a fresh system:
 
 `sudo apt-get install libck0 libck-dev`
 
-Concurrency Kit (_libck0_ and _libck-dev_) is included in the base repositories for Ubuntu 14.10 (Utopic Unicorn) and later.  You will need to manually install it on earlier versions of Ubuntu and on Debian.  Please visit [this page](../Manually-installing-Concurrency-Kit-on-Ubuntu-and-Debian) for instructions.
+Concurrency Kit (_libck0_ and _libck-dev_) is included in the base repositories for Ubuntu 14.10 (Utopic Unicorn) and later.  You will need to manually install it on earlier versions of Ubuntu and on Debian.  Please visit [this page](https://github.com/thejinx0r/node-gdrive-fuse/wiki/Manually-installing-Concurrency-Kit-on-Ubuntu-and-Debian) for instructions.
 
 Also, due to a package conflict within Ubuntu, node.js is referred to as 'nodejs' instead of 'node' on this platform.  You _may_ need to create the following symbolic link (assuming you are not using the Ubuntu 'node' package on your system)
 
