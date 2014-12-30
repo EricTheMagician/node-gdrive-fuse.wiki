@@ -1,5 +1,5 @@
-#Installation instructions for Ubuntu <14.04
-libck-dev packages are available as part of ubuntu in versions 14.10 and newer.
+#Manual installation instructions for Concurrency Kit
+Packages for Concurrency Kit (_libck0_ and _libck-dev_) is included in the base repositories for Ubuntu 14.10 (Utopic Unicorn) and later. You will need to manually install it on earlier versions of Ubuntu and on Debian. 
 
 ##Download
 To install it on older versions, download the latest version available [here](https://launchpad.net/ubuntu/+source/ck)
