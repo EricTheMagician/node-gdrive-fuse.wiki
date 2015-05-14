@@ -24,9 +24,9 @@ On Ubuntu Server, you need to make sure the following packages are installed:
 
 You can use these commands to install them all under root on a fresh system:
 
-`sudo add-apt-repository ppa:chris-lea/node.js
-`sudo apt-get update 
-`sudo apt-get install nodejs
+`sudo add-apt-repository ppa:chris-lea/node.js`
+`sudo apt-get update`
+`sudo apt-get install nodejs`
  
 `sudo apt-get install git pkg-config build-essential fuse libfuse-dev`
 
