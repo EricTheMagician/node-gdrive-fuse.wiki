@@ -3,6 +3,7 @@
 ###Requirements
 This code has been designed and is tested to work on the following Operating Systems:  
 * Apple OS X 10.x  
+* Ubuntu Server 12.04 LTS 
 * Ubuntu Server 14.04.1 LTS  
 
 **This code is not compatible with Windows.**
@@ -13,8 +14,7 @@ On Apple OS X, you need to install osxfuse and concurrencykit.
 On Ubuntu Server, you need to make sure the following packages are installed:
 
 * git
-* nodejs
-* npm
+* npm (+nodejs)
 * pkg-config
 * build-essential
 * fuse
@@ -22,9 +22,13 @@ On Ubuntu Server, you need to make sure the following packages are installed:
 * libck0
 * libck-dev
 
-You can use these commands to install them all on a fresh system:
+You can use these commands to install them all under root on a fresh system:
+
+`sudo add-apt-repository ppa:chris-lea/node.js
+`sudo apt-get update 
+`sudo apt-get install nodejs
  
-`sudo apt-get install git nodejs npm pkg-config build-essential fuse libfuse-dev`
+`sudo apt-get install git pkg-config build-essential fuse libfuse-dev`
 
 `sudo apt-get install libck0 libck-dev`
 
@@ -33,6 +37,11 @@ Concurrency Kit (_libck0_ and _libck-dev_) is included in the base repositories 
 Also, due to a package conflict within Ubuntu, node.js is referred to as 'nodejs' instead of 'node' on this platform.  You _may_ need to create the following symbolic link (assuming you are not using the Ubuntu 'node' package on your system)
 
 `ln -s /usr/bin/nodejs /usr/bin/node`
+`ln -s /usr/bin/nodejs /usr/local/bin/node`
+
+You _may_ need to create the following symbolic link too:
+
+`ln -s /usr/bin/npm /usr/local/bin/npm`
   
 For other 'flavors' of Linux, you may need to install additional packages or make other configuration changes.  If you find yourself in this situation and have solved any issues, please share your findings.  
   
