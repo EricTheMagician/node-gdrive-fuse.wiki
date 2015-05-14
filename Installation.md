@@ -9,7 +9,7 @@ This code has been designed and is tested to work on the following Operating Sys
 **This code is not compatible with Windows.**
 
 ##Prerequisite Software
-On Apple OS X, you need to install osxfuse and concurrencykit.
+On Apple OS X, you need to install osxfuse, build-essential and concurrencykit.
 
 On Ubuntu Server, you need to make sure the following packages are installed:
 
