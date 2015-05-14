@@ -25,9 +25,12 @@ On Ubuntu Server, you need to make sure the following packages are installed:
 You can use these commands to install them all under root on a fresh system:
 
 `sudo add-apt-repository ppa:chris-lea/node.js`
+
 `sudo apt-get update`
+
 `sudo apt-get install nodejs`
  
+
 `sudo apt-get install git pkg-config build-essential fuse libfuse-dev`
 
 `sudo apt-get install libck0 libck-dev`
@@ -37,6 +40,7 @@ Concurrency Kit (_libck0_ and _libck-dev_) is included in the base repositories 
 Also, due to a package conflict within Ubuntu, node.js is referred to as 'nodejs' instead of 'node' on this platform.  You _may_ need to create the following symbolic link (assuming you are not using the Ubuntu 'node' package on your system)
 
 `ln -s /usr/bin/nodejs /usr/bin/node`
+
 `ln -s /usr/bin/nodejs /usr/local/bin/node`
 
 You _may_ need to create the following symbolic link too:
