@@ -5,6 +5,7 @@ This code has been designed and is tested to work on the following Operating Sys
 * Apple OS X 10.x  
 * Ubuntu Server 12.04 LTS 
 * Ubuntu Server 14.04.1 LTS  
+* Arch Linux
 
 **This code is not compatible with Windows.**
 
