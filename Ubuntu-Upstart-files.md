@@ -1,10 +1,10 @@
 !!!!!WARNING!!!!!
 
-These files are NOT thoroughly tested and may cause your computer to have kittens or other strange, unexpected phenomenon. You are using them at your own risk!
+Any files listed here are NOT thoroughly tested and may cause your computer to have kittens or other strange, unexpected phenomenon. You are using them at your own risk!
 
 ...with that said...
 
-I created two Upstart configuration files for this project and they are working just fine for me.  Until they are accepted as part of the "Official" distribution, you may create the files on your own from the scripts listed below:
+I created an Upstart configuration file for this project and it is working just fine for me.  Until it is accepted as part of the "Official" distribution, you may create this file on your own from the script listed below:
 
 **gdrive.conf**
 ```
