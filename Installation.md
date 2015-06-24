@@ -66,7 +66,6 @@ If you have a working set of instructions for other environments, please contact
   2. Visit this link and follow the steps to authenticate your account to allow GDriveFS to access your files.
   3. Copy the access code as indicated by the pop up window and paste it in the terminal. Press enter and it should say "Access Token Set".
 7. `coffee fs.coffee`
-8. optional: `coffee watch.coffee`. The Watcher monitors the cache folder so that it doesn't get too large.
 
 ##Unmounting
 To unmount:
