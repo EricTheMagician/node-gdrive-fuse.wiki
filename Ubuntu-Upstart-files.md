@@ -31,24 +31,3 @@ post-stop script
     exec fusermount -u /mnt/gdrive
 end script
 ```
-
-**watch-gdrive.conf**
-```
-author "dellipse"
-description "Upstart Script to run node-gdrive-fuse as a service on Ubuntu/Debian based systems, as well as others"
-
-#Set username for the process. Should probably be what you use for logging in
-setuid root
-setgid nogroup
-
-#This is the install directory. You need to change this to the location where you installed the the software
-env DIR=/var/installs/node-gdrive-fuse/src
-chdir /var/installs/node-gdrive-fuse/src
-
-start on filesystem and net-device-up IFACE!=lo
-stop on runlevel [016]
-
-respawn
-
-exec coffee $DIR/watch.coffee
-```
