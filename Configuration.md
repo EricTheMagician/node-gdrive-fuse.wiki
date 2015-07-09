@@ -13,4 +13,4 @@ The parameters that can be tuned are:
 6. **refreshDelay**: This parameters sets the time interval at which Google is pinged for file changes and updates. Set it to a higher value if remote changes occur infrequently or are not important to you. The interval delay is in milliseconds. Default: 60000 
 7. **debug**: This can be set to either True or False. If True, it will display the debugging to console. Otherwise, it will save it in "/tmp/GDriveF4JS.log". Default: False
 
-8. **Advanced**: if you want to use your own api keys, you can set these fields: clientId, clientSecret and redirectUrl 
+**Advanced**: If you want to use your own api keys, you can set these fields: clientId, clientSecret and redirectUrl 
