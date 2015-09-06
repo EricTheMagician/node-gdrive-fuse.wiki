@@ -1,3 +1,8 @@
+#This page is outdated
+The information contained on this page is outdated. Please refer to https://github.com/thejinx0r/node-gdrive-fuse/wiki/Installation for the latest installation
+
+This page is being kept while in transition to a newer version
+
 #Installation Instructions
 
 ###Requirements
