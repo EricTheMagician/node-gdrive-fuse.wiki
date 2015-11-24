@@ -15,12 +15,13 @@ On Apple OS X, you need to install git, osxfuse, npm (+nodejs), pkg-config, buil
 On Ubuntu Server, you need to make sure the following packages are installed:
 
 * git
-* npm (+nodejs)
 * pkg-config
 * build-essential
 * fuse
 * libfuse-dev
   
+You will also need to install nodejs (tested with v5.0.0) on your system. The preferred installation method is to use Node Version Manager (nvm) found here: https://github.com/creationix/nvm
+
 For other 'flavors' of Linux, you may need to install additional packages or make other configuration changes.  If you find yourself in this situation and have solved any issues, please share your findings.  
   
 If you have a working set of instructions for other environments, please contact the author.
