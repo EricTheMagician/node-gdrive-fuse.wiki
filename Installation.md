@@ -38,8 +38,8 @@ If you have a working set of instructions for other environments, please contact
   1. On first load, you will be presented with a [link to a google authentication page](https://accounts.google.com/o/oauth2/auth?access_type=offline&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&approval_prompt=force&response_type=code&client_id=520595891712-ofd914r711g7cuq8uofet8ekf7mneo2g.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Fdevbox.example.com%2F)
   2. Visit this link and follow the steps to authenticate your account to allow GDriveFS to access your files.
   3. Copy the access code as indicated by the pop up window and paste it in the terminal. Press enter and it should say "Access Token Set".
-7. `echo -e "\nuser_allow_other\n" >> /etc/fuse.conf`
-8. `node fs.es6.js`
+  4. On first load: `echo -e "\nuser_allow_other\n" >> /etc/fuse.conf`
+7. `node fs.es6.js`
 
 ##Unmounting
 To unmount:
